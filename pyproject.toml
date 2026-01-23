@@ -1,0 +1,57 @@
+[project]
+name = "ocr-it-pub-admin"
+version = "0.1.0"
+description = "OCR pipeline for Italian public administration PDFs"
+requires-python = ">=3.11"
+dependencies = [
+    # Data processing
+    "pandas",
+    "tqdm",
+
+    # PDF/image handling
+    "pypdf",
+    "pdf2image",
+    "pillow",
+
+    # Utils
+    "httpx",
+    "orjson",
+
+    # Notebook
+    "ipykernel",
+]
+
+[project.optional-dependencies]
+# Top performers from OmniDocBench (install what you need)
+
+# 1. PaddleOCR-VL (0.9B) - Best overall: 92.86
+paddleocr = ["paddleocr[doc-parser]", "paddlepaddle-gpu"]
+
+# 2. MinerU2.5 (1.2B) - 90.67 overall
+mineru = ["mineru[all]"]
+
+# 3. MonkeyOCR (3B) - 88.85 overall (GitHub install, see notebook)
+
+# 4. dots.ocr (3B) - 88.41 (GitHub/HF install)
+dots = ["transformers>=4.57.0", "accelerate"]
+
+# 5. Deepseek-OCR (3B) - 87.01
+deepseek = ["deepseek-ocr"]
+
+# 6. olmOCR (7B) - 81.79
+olmocr = ["olmocr"]
+
+# 7. Dolphin (0.3B) - 83.21 (lightweight, GitHub install)
+
+# Transformers-based models (OCRVerse, GOT-OCR, dots.ocr)
+transformers = ["transformers>=4.57.0", "accelerate", "flash-attn"]
+
+# Common combo for testing
+recommended = [
+    "paddleocr[doc-parser]",
+    "mineru[all]",
+    "transformers>=4.57.0",
+    "accelerate",
+]
+
+dev = ["ipython", "jupyter"]

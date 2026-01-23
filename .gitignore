@@ -1,0 +1,20 @@
+# Data
+data/raw/*
+data/processed/*
+!data/*/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# uv
+.python-version
+
+# IDE
+.idea/
+.vscode/
