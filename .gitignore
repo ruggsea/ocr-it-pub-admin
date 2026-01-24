@@ -14,7 +14,3 @@ __pycache__/
 # IDE
 .idea/
 .vscode/
-
-# Data - allow PDFs and processed outputs
-!data/raw/pdfs/*.pdf
-!data/processed/*.txt
