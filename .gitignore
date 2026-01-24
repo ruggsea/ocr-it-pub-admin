@@ -1,12 +1,8 @@
-# Data
-data/raw/*
-data/processed/*
-!data/*/.gitkeep
-
 # Python
 __pycache__/
 *.py[cod]
 .venv/
+.venv_old/
 .env
 
 # Jupyter
@@ -18,3 +14,7 @@ __pycache__/
 # IDE
 .idea/
 .vscode/
+
+# Data - allow PDFs and processed outputs
+!data/raw/pdfs/*.pdf
+!data/processed/*.txt
