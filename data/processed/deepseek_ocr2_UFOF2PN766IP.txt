@@ -1,0 +1,76 @@
+--- Page 1 ---
+<|ref|>title<|/ref|><|det|>[[300, 150, 692, 189]]<|/det|>
+# Ufficio Legislativo e Legale
+della Presidenza della Regione Siciliana
+
+<|ref|>text<|/ref|><|det|>[[91, 222, 290, 239]]<|/det|>
+Prot. n. ___17797
+
+<|ref|>text<|/ref|><|det|>[[397, 222, 500, 238]]<|/det|>
+90.11/2019
+
+<|ref|>text<|/ref|><|det|>[[530, 222, 696, 238]]<|/det|>
+del 6 Agosto 2019
+
+<|ref|>text<|/ref|><|det|>[[737, 222, 822, 238]]<|/det|>
+/ Pos. n. 2
+
+<|ref|>text<|/ref|><|det|>[[465, 288, 897, 322]]<|/det|>
+Assessorato regionale del Territorio e dell'Ambiente
+Dipartimento regionale dell'Ambiente
+
+<|ref|>text<|/ref|><|det|>[[598, 337, 894, 354]]<|/det|>
+(Rif. Nota 10 luglio 2019, n. 48573)
+
+<|ref|>text<|/ref|><|det|>[[90, 386, 899, 420]]<|/det|>
+Oggetto: Richiesta di riammissione in servizio avanzata da ex contrattisti ai sensi dell'art. 12 della L.r. n. 9 del 7.05.2015.
+
+<|ref|>text<|/ref|><|det|>[[90, 451, 902, 542]]<|/det|>
+1. Con la nota in riferimento, codesto Dipartimento ha chiesto di conoscere l'avviso dello scrivente Ufficio in ordine alle determinazioni che l'Ente Parco dei Nebrodi dovrebbe assumere sulla richiesta di stabilizzazione formulata da alcuni ex contrattisti, ai sensi dell'art. 12 della L.r. n. 9 del 7.05.2015.
+
+<|ref|>text<|/ref|><|det|>[[90, 550, 902, 617]]<|/det|>
+Il Richiedente, poiché nell'esercizio dei propri compiti istituzionali sarà tenuto ad esprimersi sul comportamento che l'Ente Parco dovrà mantenere, rappresenta di avere riportato integralmente la richiesta di parere formulata dal legale esterno, incaricato del contenzioso.
+
+<|ref|>text<|/ref|><|det|>[[89, 624, 902, 740]]<|/det|>
+In tale richiesta, dopo avere analiticamente descritto l'iter cronologico che ha portato al giudizio non definito innanzi al Tribunale di Patti, si conclude ritenendo che l'Ente convenuto non possa "adottare alcun provvedimento in materia del personale senza il placet dell'organo di controllo e senza che venga risolto il problema delle oggettive difficoltà a reperire la necessaria copertura finanziaria...".
+
+<|ref|>text<|/ref|><|det|>[[89, 746, 901, 814]]<|/det|>
+In ordine alle problematiche rappresentate il Dipartimento chiede, quindi, l'avviso di questo Ufficio "al fine di sciogliere i dubbi interpretativi connessi con la normativa di riferimento e con la posizione assunta dall'Ente nei rapporti intercorsi".
+
+<|ref|>text<|/ref|><|det|>[[89, 845, 903, 888]]<|/det|>
+2. Va preliminarmente osservato che questo Ufficio è istituzionalmente chiamato a rendere pareri sulla interpretazione o sull'applicazione di norme regionali (di fonte legislativa o regolamentare), e
+
+--- Page 2 ---
+<|ref|>text<|/ref|><|det|>[[90, 42, 901, 83]]<|/det|>
+non anche ad esprimersi in ordine alla legittimità e/o correttezza di atti o provvedimenti, riconducibili esclusivamente alla competenza dell’Amministrazione attiva.
+
+<|ref|>text<|/ref|><|det|>[[90, 91, 902, 158]]<|/det|>
+Nondimeno, si osserva come l'Ente Parco dei Nebrodi, riscontrando l'istanza ex L.r. n.9/2015, art. 12, commi 4 e 5, abbia già rilevato la non sussistenza delle condizioni e dei presupposti ai fini dell'accoglimento.
+
+<|ref|>text<|/ref|><|det|>[[90, 165, 904, 233]]<|/det|>
+Peraltro, si ritiene che nel caso di specie, lo Scrivente non potrebbe esprimersi in alcun modo su ipotesi di soluzioni conciliative riguardanti un contenzioso per il quale l'Ente Parco dei Nebrodi è stato rappresentato in giudizio non da questo Ufficio, bensì da un avvocato del libero foro.
+
+<|ref|>text<|/ref|><|det|>[[90, 263, 550, 280]]<|/det|>
+Nei termini che precedono viene reso il parere richiesto.
+
+<|ref|>text<|/ref|><|det|>[[540, 288, 575, 299]]<|/det|>
+***
+
+<|ref|>text<|/ref|><|det|>[[90, 312, 903, 380]]<|/det|>
+Si ricorda che in conformità alla Circolare presidenziale 8 settembre 1998, n. 16586/66.98.12, trascorsi 90 giorni dalla data di ricevimento del presente parere senza che codesta Amministrazione ne comunichi la riservatezza, lo stesso potrà essere inserito nella banca dati "FONS".
+
+<|ref|>text<|/ref|><|det|>[[102, 427, 275, 459]]<|/det|>
+Avv. David Bologna
+FIRMATO*
+
+<|ref|>text<|/ref|><|det|>[[604, 524, 854, 542]]<|/det|>
+L'AVVOCATO GENERALE
+
+<|ref|>text<|/ref|><|det|>[[618, 542, 833, 559]]<|/det|>
+Avv. Gianluigi M. Amico
+
+<|ref|>text<|/ref|><|det|>[[675, 565, 783, 582]]<|/det|>
+FIRMATO \( ^{*} \) 
+
+<|ref|>text<|/ref|><|det|>[[91, 610, 657, 627]]<|/det|>
+*firma autografa sostituita a mezzo stampa, ai sensi dell'art.3 comm2 d.lgs.39/1993

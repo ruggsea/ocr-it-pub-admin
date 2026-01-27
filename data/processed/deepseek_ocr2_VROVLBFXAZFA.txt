@@ -1,0 +1,250 @@
+--- Page 1 ---
+<|ref|>text<|/ref|><|det|>[[168, 108, 475, 141]]<|/det|>
+Servizio 1 “Autorizzazioni e Valutazioni Ambientali” Via Ugo La Malfa, 169 - 90146 Palermo Pec: dipartimento.ambiente@certmail.regione.sicilia.it 
+
+<|ref|>text<|/ref|><|det|>[[91, 170, 437, 188]]<|/det|>
+Prot. n. 0044200 del 14/06/2023 
+
+<|ref|>text<|/ref|><|det|>[[655, 177, 894, 190]]<|/det|>
+Rif. prot. n. del 
+
+<|ref|>text<|/ref|><|det|>[[90, 214, 894, 332]]<|/det|>
+Oggetto: TP_025_IF01566 (Codice Procedura: 1566) – Società: MARSALA ENERGIE SRL – Istanza di attivazione della procedura di Valutazione di Impatto Ambientale ai sensi dell’art 23 del D.Lgs 152/2006 e ss.mm.ii.. nell’ambito del procedimento di Paur di cui all’articolo 27-bis del decreto legislativo 3 aprile 2006, n. 152 – “Realizzazione ed esercizio di un impianto agro fotovoltaico della potenza complessiva di 50,00 MW in AC e 63,50 MW in DC e di tutte le relative opere connesse ed infrastrutture, da realizzarsi nel Comune di Paceco (TP) e Misiliscemi (TP), in località casa la Pergola, piana di Misiliscemi, Timpone di Mazzamarelli, Piana delle Siggiare e Portella Soprana” 
+
+<|ref|>sub_title<|/ref|><|det|>[[247, 350, 744, 362]]<|/det|>
+## Convocazione seconda Conferenza di Servizi del 23 giugno 2023 
+
+<|ref|>text<|/ref|><|det|>[[90, 377, 900, 537]]<|/det|>
+dipartimento.energia@certmail.regione.sicilia.it;servizio5.uol.svilupporurale@pec.regione.sicilia.it;dipartimento.attivita.sanitarie @certmail.regione.sicilia.it;irfip.corpo.forestale@certmail.regione.sicilia.it;dipartimento.agricoltura@certmail.regione.sicilia.it;aut orita.bacino@certmail.regione.sicilia.it;dre_sicilia@pec.agenziademanio.it;dgscper.div19ispscI@pec.mise.gov.it;ansfisa@pec.ansf sa.gov.it;cmepa@postacert.difesa.it;marisicilia@postacert.difesa.it;aeroscuoleaeroregione3@postacert.difesa.it;arpa@pec.arpa.sic ilia.it;ternareteitaliaspa@pec.terna.it;connessioni@pec.terna.it;e- distribuzione@pec.edistribuzione.it;anas.sicilia@postacert.stradenas.it;protocollo@pec.enac.gov.it;protocollogenerale@pec.enav. it;distrettosic@pec.snam.it;rfi- dprdpt.tp@pec.rfi.it;sorptip@certmail.regione.sicilia.it;geniocivile.tp@certmail.regione.sicilia.it;dipartimento.tecnico@certmail.reg ione.sicilia.it;trapani@pec.consorzibonificasicilia.it;dogane.trapani@pec.adm.gov.it;direzione.generale@pec.asptrapani.it;comp.re v.trapani@cert.vigilfioco.it;aol.sicilia.ovest@pec.telecomitalia.it;siciliacque@siciliacquespa.com;provincia.trapani@cert.prontopt net;protocollo@pec.comune.paceco.tp.it;protocollo@pec.comune.misiliscemi.tp.it;marsalaenergie@pec.it;dario.gueci@regione.sici lia.it;segreteria.nucleo.cts@gmail.com;giovanni.gargano@regione.sicilia.it;antonino.inerillo@regione.sicilia.it;tiziana.larosa@re gione.sicilia.it;an.polizzi@regione.sicilia.it;ing.mariaproietto@libero.it 
+
+<|ref|>text<|/ref|><|det|>[[430, 550, 905, 608]]<|/det|>
+Dipartimento Regionale dell’Energia Servizio 3 - Autorizzazione Infrastrutture e Impianti Energetici Servizio 7 – Distretto Minerario di Trapani Servizio 8 U.R.I.G. 
+
+<|ref|>text<|/ref|><|det|>[[415, 625, 905, 672]]<|/det|>
+Dipartimento dello sviluppo rurale e territoriale Servizio 5 – Gestione del demanio forestale, trazzerale e usi civici U.O. 1 Demanio trazzerale 
+
+<|ref|>text<|/ref|><|det|>[[565, 690, 906, 732]]<|/det|>
+Dipartimento Regionale Attività sanitarie e Osservatorio epidemiologico Comitato tecnico regionale di radioprotezione 
+
+<|ref|>text<|/ref|><|det|>[[531, 749, 906, 763]]<|/det|>
+Ispettorato Ripartimentale delle Foreste di Trapani 
+
+<|ref|>text<|/ref|><|det|>[[452, 780, 906, 807]]<|/det|>
+Dipartimento Regionale dell'Agricoltura Servizio 3 -Multifunzionalità e diversificazione in agricoltura 
+
+<|ref|>text<|/ref|><|det|>[[494, 825, 906, 867]]<|/det|>
+Autorità di Bacino del Distretto Idrografico della Sicilia Servizio 4 - Pareri e Autorizzazioni Ambientali Demanio Idrico Fluviale e Polizia Idraulica
+
+--- Page 2 ---
+<|ref|>text<|/ref|><|det|>[[744, 68, 908, 85]]<|/det|>
+Agenzia del Demanio
+
+<|ref|>text<|/ref|><|det|>[[556, 98, 908, 146]]<|/det|>
+Ministero dello Sviluppo Economico
+Direzione Generale per le attività territoriali
+Divisione XIV - Ispettorato Territoriale Sicilia
+
+<|ref|>text<|/ref|><|det|>[[574, 158, 909, 190]]<|/det|>
+Ministero delle Infrastrutture e dei Trasporti
+ANSFISA ex USTIF
+
+<|ref|>text<|/ref|><|det|>[[480, 203, 905, 236]]<|/det|>
+Comando Militare Esercito “Sicilia”
+SM - Ufficio Logistico, Demanio, Servitù Militari e CBI
+
+<|ref|>text<|/ref|><|det|>[[530, 248, 909, 281]]<|/det|>
+Comando Marittimo Sicilia
+Ufficio Infrastrutture Demanio - Sezione Demanio
+
+<|ref|>text<|/ref|><|det|>[[660, 293, 909, 326]]<|/det|>
+Comando Scuole A.M. /3^ R.A.
+Reparto Territorio e Patrimonio
+
+<|ref|>text<|/ref|><|det|>[[803, 338, 909, 355]]<|/det|>
+ARPA Sicilia
+
+<|ref|>text<|/ref|><|det|>[[825, 368, 909, 385]]<|/det|>
+Terna SpA
+
+<|ref|>text<|/ref|><|det|>[[636, 398, 909, 431]]<|/det|>
+E- Distribuzione S.p.A.
+Distribuzione territoriale rete Sicilia
+
+<|ref|>text<|/ref|><|det|>[[650, 443, 909, 491]]<|/det|>
+ANAS S.P.A.
+Coordinamento Territoriale Sicilia
+Compartimento di Palermo
+
+<|ref|>text<|/ref|><|det|>[[852, 503, 909, 519]]<|/det|>
+ENAC
+
+<|ref|>text<|/ref|><|det|>[[801, 533, 908, 550]]<|/det|>
+ENAV S.p.A.
+
+<|ref|>text<|/ref|><|det|>[[776, 563, 909, 580]]<|/det|>
+SNAM Rete Gas
+
+<|ref|>text<|/ref|><|det|>[[678, 593, 909, 611]]<|/det|>
+RFI - Rete Ferroviaria Italiana
+
+<|ref|>text<|/ref|><|det|>[[612, 623, 909, 641]]<|/det|>
+Soprintendenza BB.CC.AA. di Trapani
+
+<|ref|>text<|/ref|><|det|>[[404, 653, 909, 702]]<|/det|>
+Dipartimento Tecnico Regionale
+Ufficio del Genio Civile di Trapani
+Servizio 9- Ufficio Regionale del Genio Civile -Sevizio Geologico
+
+<|ref|>text<|/ref|><|det|>[[555, 715, 909, 748]]<|/det|>
+Consorzio di Bonifica della Sicilia Occidentale
+Consorzio di Bonifica 1 - Trapani
+
+<|ref|>text<|/ref|><|det|>[[657, 761, 909, 779]]<|/det|>
+Agenzia delle Dogane di Trapani
+
+<|ref|>text<|/ref|><|det|>[[602, 791, 909, 808]]<|/det|>
+Azienda Sanitaria Provinciale di Trapani
+
+<|ref|>text<|/ref|><|det|>[[578, 821, 909, 839]]<|/det|>
+Vigili del Fuoco Comando Provinciale (TP)
+
+<|ref|>text<|/ref|><|det|>[[598, 851, 909, 881]]<|/det|>
+TELECOM ITALIA S.P.A Open Access
+AOA S. – AOL/SIC. OVEST
+
+--- Page 3 ---
+<|ref|>text<|/ref|><|det|>[[621, 99, 910, 115]]<|/det|>
+Libero Consorzio Comunale di Trapani
+
+<|ref|>text<|/ref|><|det|>[[728, 129, 910, 145]]<|/det|>
+Comune di Paceco (TP)
+
+<|ref|>text<|/ref|><|det|>[[691, 158, 910, 175]]<|/det|>
+Comune di Misiliscemi (TP)
+
+<|ref|>text<|/ref|><|det|>[[678, 189, 910, 204]]<|/det|>
+MARSALA ENERGIE S.R.L.
+
+<|ref|>text<|/ref|><|det|>[[208, 219, 919, 251]]<|/det|>
+E, p.c. Nucleo di Coordinamento della Commissione Tecnico Specialistica (C.T.S.) per le autorizzazioni ambientali di competenza regionale
+
+<|ref|>text<|/ref|><|det|>[[774, 271, 919, 287]]<|/det|>
+Dirigente Generale
+
+<|ref|>text<|/ref|><|det|>[[866, 293, 919, 308]]<|/det|>
+SEDE
+
+<|ref|>text<|/ref|><|det|>[[89, 330, 919, 407]]<|/det|>
+La Società MARSALA ENERGIE S.R.L. con nota acquisita da questo Dipartimento al prot. DRA n. 53401 del 02/08/2021 integrata con nota prot. DRA n. 59297 del 03/09/2021 ha presentato istanza di Valutazione d'Impatto Ambientale (V.I.A.) nell'ambito del Provvedimento Autorizzatorio Unico Regionale (P.A.U.R.) ai sensi dell'art. 27-bis del D.Lgs 152/2006 e ss.mm.ii. per il progetto di cui all'oggetto, tramite il Portale Ambientale di questo Assessorato.
+
+<|ref|>text<|/ref|><|det|>[[108, 409, 909, 458]]<|/det|>
+Visto il decreto legislativo n. 152/2006 e s.m.i. recante “Norme in materia ambientale” ed in particolare l’art. 27-bis (provvedimento Autorizzatorio Unico Regionale) come introdotto dal decreto legislativo 104/2017;
+
+<|ref|>text<|/ref|><|det|>[[109, 462, 908, 543]]<|/det|>
+Vista la legge regionale 16/12/2008, n. 19 “Norme per la riorganizzazione dei dipartimenti regionali. Ordinamento del Governo e dell'Amministrazione della Regione” e ss.mm.ii. e in particolare l'art. 7 (Attribuzioni degli Assessorati regionali) con il quale questo Assessorato è stato individuato quale Autorità Competente in materia di V.I.A. di cui al Titolo III della parte seconda del D.Lgs. n. 152/2006 e ss.mm.ii.;
+
+<|ref|>text<|/ref|><|det|>[[109, 544, 907, 630]]<|/det|>
+Vista il Decreto del Presidente della Regione 5/04/2022, n. 9 “Regolamento di attuazione del Titolo II della l.r. n.19/2008. Rimodulazione degli assetti organizzativi dei Dipartimenti regionali ai sensi dell'art. 13, comma 3, della legge regionale marzo 2016, n. 3”, pubblicato sulla GURS n. 25, parte I, del 1 giugno 2022, confermando a questo Servizio le competenze in materia di V.I.A. e di P.A.U.R. di cui al Titolo III parte seconda del D.Lgs. n. 152/2006 e ss.mm.ii.;
+
+<|ref|>text<|/ref|><|det|>[[109, 634, 906, 667]]<|/det|>
+Visto il D.D.G. n. 563 del 15/06/2022, con il quale è stato conferito al Dott. Antonio Patella l'incarico di Dirigente Responsabile del Servizio 1;
+
+<|ref|>text<|/ref|><|det|>[[109, 671, 907, 720]]<|/det|>
+Vista la legge regionale 07/05/2015, n. 9 e in particolare l'art. 91 (Norme in materia di autorizzazioni ambientali di competenza regionale) come modificato in ultimo dall'art. 25 comma 7 della legge regionale 12/05/2020, n. 9;
+
+<|ref|>text<|/ref|><|det|>[[109, 724, 907, 790]]<|/det|>
+Visto il decreto assessoriale n. 207/Gab del 17/05/2016 con il quale, ai sensi dell'art. 91 della l.r. n. 9/2015 come integrato dall'art. 44 della l.r. n. 3/2016, nonché in conformità ai criteri fissati dalla deliberazione della Giunta Regionale n.189 del 21/07/2015, è stata istituita la “Commissione tecnico Specialistica per le autorizzazioni ambientali di competenza regionale” (nel seguito “C.T.S.”);
+
+<|ref|>text<|/ref|><|det|>[[109, 793, 907, 842]]<|/det|>
+Vista la nota del Dirigente Generale di questo Dipartimento prot. D.R.A. n. 23797 del 09/04/2019, recante “Prime linee di indirizzo in materia di procedimento per il rilascio del provvedimento Autorizzatorio Unico regionale (P.A.U.R.)”;
+
+<|ref|>text<|/ref|><|det|>[[109, 846, 907, 880]]<|/det|>
+Visto il decreto assessoriale n. 295/Gab del 28/06/2019, con il quale è stata approvata la “Direttiva per la corretta applicazione delle procedure di valutazione ambientale dei progetti”;
+
+--- Page 4 ---
+<|ref|>text<|/ref|><|det|>[[114, 55, 905, 87]]<|/det|>
+Visti i provvedimenti di nomina e/o di revoca dei componenti della C.T.S., dati in primis dal decreto assessoriale n. 230/Gab del 27/05/2016 ed in ultimo dal decreto assessoriale n. 116/Gab del 27/05/2022;
+
+<|ref|>text<|/ref|><|det|>[[114, 88, 905, 120]]<|/det|>
+Visto il Decreto Assessoriale n.170/GAB del 26/07/2022, con il quale vengono prorogati fino al 31/12/2022 i componenti della C.T.S. nominati con D.A. n. 311/GAB del 23/07/2019;
+
+<|ref|>text<|/ref|><|det|>[[113, 122, 906, 171]]<|/det|>
+Visto il decreto assessoriale n. 265/Gab del 15/12/2021, con il quale a far data dal 02/01/2022 si è provveduto all'attualizzazione dell'organizzazione della C.T.S. in precedenza regolamentata dal decreto assessoriale n. 57/Gab del 28/02/2020 oggi abrogato;
+
+<|ref|>text<|/ref|><|det|>[[114, 175, 905, 207]]<|/det|>
+Vista la legge regionale 21/05/2019, n. 7 “Disposizioni per i procedimenti amministrativi e la funzionalità dell’azione amministrativa” e ss.mm.ii.;
+
+<|ref|>text<|/ref|><|det|>[[114, 212, 905, 244]]<|/det|>
+Vista la nota di questo Servizio 1 prot. DRA n. 61324 del 13/09/2021, recante comunicazione al Proponente ed alle Amministrazioni ed Enti in indirizzo di:
+
+<|ref|>text<|/ref|><|det|>[[143, 248, 905, 314]]<|/det|>
+- procedibilità istanza e pubblicazione ex art. 27-bis comma 2 del D.lgs. n. 152/2006 e ss.mm.ii., sul Portale Ambientale (link: https://si-vvi.regione.sicilia.it), della documentazione trasmessa dal proponente a corredo dell'istanza prot. DRA n. 53401 del 02/08/2021 integrata con nota prot. DRA n. 59297 del 03/09/2021;
+
+<|ref|>text<|/ref|><|det|>[[144, 316, 905, 348]]<|/det|>
+- avvio del procedimento ex artt. 9 e 10 della legge regionale n. 7/2019 e ss.mm.ii. (artt. 7 e 8 della legge n. 241/1990 e ss.mm.ii.);
+
+<|ref|>text<|/ref|><|det|>[[114, 352, 905, 385]]<|/det|>
+Vista la nota di questo Servizio 1 prot. DRA n. 75253 del 05/11/2021, recante comunicazione di pubblicazione dell'avviso al pubblico ex art. 27-bis, comma 4 del D.Lgs 152/2006 e ss.mm.ii.;
+
+<|ref|>text<|/ref|><|det|>[[114, 388, 905, 437]]<|/det|>
+Visto il Parere Istruttorio Intermedio (P.I.I.) n. 157/2022 del 02/09/2022 della C.T.S., recante criticità sulla documentazione presentata dal Proponente, notificato al Proponente con nota prot. n. 67035 del 15/09/2022;
+
+<|ref|>text<|/ref|><|det|>[[114, 442, 905, 474]]<|/det|>
+Vista la nota prot. DRA n. 70134 del 28/09/2022 con la quale il Proponente ha richiesto una proroga di centottanta (180) giorni per dare riscontro al P.I.I.;
+
+<|ref|>text<|/ref|><|det|>[[114, 479, 905, 511]]<|/det|>
+Vista la nota prot. DRA n. 93698 del 30/12/2022 con la quale il Proponente ha dato riscontro alle osservazioni/integrazioni contenute nel sopra citato P.I.I. n. 157/2022 del 02/09/2022;
+
+<|ref|>sub_title<|/ref|><|det|>[[346, 527, 652, 561]]<|/det|>
+## IL DIRIGENTE DEL SERVIZIO 1
+n.q. di Responsabile del procedimento
+
+<|ref|>sub_title<|/ref|><|det|>[[448, 578, 549, 593]]<|/det|>
+## CONVOCA
+
+<|ref|>text<|/ref|><|det|>[[89, 613, 905, 664]]<|/det|>
+i destinatari della presente alla riunione della seconda Conferenza di Servizi Istruttoria che si terrà in data 23/06/2023 alle ore 10:30 esclusivamente in via telematica e in modalità audio/video tramite la piattaforma Skype, accessibile tramite il seguente collegamento:
+
+<|ref|>sub_title<|/ref|><|det|>[[355, 682, 642, 697]]<|/det|>
+## https://join.skype.com/JPJCThInUfRb
+
+<|ref|>text<|/ref|><|det|>[[90, 716, 634, 732]]<|/det|>
+Nello specifico, la suddetta riunione si svolgerà secondo le seguenti fasi:
+
+<|ref|>text<|/ref|><|det|>[[120, 734, 905, 766]]<|/det|>
+- descrizione introduttiva, da parte del proponente, della documentazione integrativa contenente i chiarimenti richiesti nel corso della prima riunione;
+
+<|ref|>text<|/ref|><|det|>[[120, 768, 906, 853]]<|/det|>
+- acquisizione dei pareri ai fini della VIA da parte dagli Enti/amministrazioni competenti non pronunciatisi nel corso della prima riunione, precisando che all'esito della riunione si concluderà la fase di acquisizione dei suddetti pareri nel rispetto di quanto previsto dal punto 7 della già menzionata “Direttiva per la corretta applicazione delle procedure di valutazione ambientale dei progetti” approvata con il D.A. n. 295/Gab del 28/06/2019.
+
+--- Page 5 ---
+<|ref|>text<|/ref|><|det|>[[91, 55, 323, 70]]<|/det|>
+Si precisa infine quanto segue:
+
+<|ref|>text<|/ref|><|det|>[[120, 71, 906, 155]]<|/det|>
+ai sensi dell'art. 19 comma 3 della L.R. n. 7/2019 e ss.mm.ii., ciascun Ente/Amministrazione convocato è rappresentato da un unico soggetto abilitato ad esprimere definitivamente e in modo univoco e vincolante la posizione dello stesso Ente/Amministrazione su tutte le decisioni di competenza della CdS, anche indicando le modifiche progettuali eventualmente necessarie ai fini dell'assenso;
+
+<|ref|>text<|/ref|><|det|>[[120, 157, 906, 225]]<|/det|>
+ai sensi dell'art. 19 comma 5 della L.R. n. 7/2019 e ss.mm.ii., ciascun Ente/Amministrazione convocato definisce autonomamente le modalità di designazione del rappresentante unico di tutti gli enti ed organismi ricompresi nel rispettivo livello territoriale di governo nonché l'eventuale partecipazione di questi ultimi ai lavori della CdS;
+
+<|ref|>text<|/ref|><|det|>[[120, 226, 907, 364]]<|/det|>
+ai sensi dell'art. 19 comma 6 della L.R. n. 7/2019 e ss.mm.ii., all'esito dell'ultima riunione questo Servizio assumerà la determinazione motivata di conclusione della CdS sulla base delle posizioni prevalenti espresse dai rappresentanti degli Enti/Amministrazioni competenti, considerando acquisito l'assenso senza condizioni degli Enti/Amministrazioni il cui rappresentante non abbia partecipato alle riunioni ovvero, pur partecipandovi, non abbia espresso la propria posizione o abbia espresso un dissenso non motivato o riferito a questioni che non costituiscono oggetto della CdS; - restano ferme le responsabilità dell'Ente/Amministrazione, nonché quelle dei singoli dipendenti appartenenti allo stesso, per l'eventuale assenso, ancorché implicito.
+
+<|ref|>text<|/ref|><|det|>[[89, 381, 905, 432]]<|/det|>
+Copia del presente atto sarà comunicato, a mezzo pec, ai soggetti in indirizzo e pubblicato sul sito web del Dipartimento Regionale dell'Ambiente (rif.https://www.regione.sicilia.it/istituzioni/regione/struttureregionali/assessorato-territorio-ambiente/dipartimento-ambiente).
+
+<|ref|>text<|/ref|><|det|>[[171, 484, 395, 500]]<|/det|>
+Il Funzionario Direttivo P.O.
+
+<|ref|>text<|/ref|><|det|>[[192, 501, 333, 519]]<|/det|>
+Antonio Polizzi
+
+<|ref|>text<|/ref|><|det|>[[562, 449, 866, 466]]<|/det|>
+Il Dirigente Responsabile del Servizio 1
+
+<|ref|>text<|/ref|><|det|>[[570, 476, 650, 512], [660, 468, 826, 514]]<|/det|>
+Antonio
+Patella
+Antonio Patella
+Data: 2023.06.13 14:08:55
++02'00'
