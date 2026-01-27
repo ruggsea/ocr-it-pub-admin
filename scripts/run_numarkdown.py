@@ -31,7 +31,12 @@ model = Qwen2_5_VLForConditionalGeneration.from_pretrained(
 )
 print("Model loaded.", flush=True)
 
-for pdf in sorted(PDF_DIR.glob("*.pdf")):
+# Process smallest PDFs first
+all_pdfs = sorted(PDF_DIR.glob("*.pdf"))
+import fitz as fitz_check
+all_pdfs.sort(key=lambda p: len(fitz_check.open(p)))
+
+for pdf in all_pdfs:
     out_path = OUT_DIR / f"numarkdown_{pdf.stem}.txt"
     if out_path.exists():
         print(f"Skipping {pdf.name} (already processed)", flush=True)
@@ -44,7 +49,7 @@ for pdf in sorted(PDF_DIR.glob("*.pdf")):
 
     for page_num, page in enumerate(doc, 1):
         # Render page to image
-        pix = page.get_pixmap(dpi=150)
+        pix = page.get_pixmap(dpi=100)
         img = Image.frombytes("RGB", [pix.width, pix.height], pix.samples)
 
         try:
@@ -73,7 +78,7 @@ for pdf in sorted(PDF_DIR.glob("*.pdf")):
             with torch.no_grad():
                 model_output = model.generate(
                     **model_input,
-                    max_new_tokens=2048,
+                    max_new_tokens=1024,
                     do_sample=False
                 )
 

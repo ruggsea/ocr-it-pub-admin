@@ -1,0 +1,61 @@
+--- Page 1 ---
+<think>
+1. **Identify and Transcribe Header Information:** The document starts with a logo followed by several lines of text representing an organizational hierarchy. I will transcribe this text as a block of plain text, maintaining the line breaks for readability.
+
+2. **Transcribe Document Number and Date:** Below the organizational hierarchy, there's a document number "Siracusa prot. n. 0136563 del 27/6/2019". This should be transcribed as a separate paragraph.
+
+3. **Transcribe Subject Line (Oggetto):** The next section is the subject line, starting with "Oggetto:". This is a standard heading for a document's subject, so it will be rendered as a level 2 or 3 heading. Given its length and prominence, a level 2 heading seems appropriate.
+
+4. **Transcribe Additional Identifying Information:** Following the subject line, there's more identifying information: "S.A.: Soprintendenza per i Beni Culturali e Ambientali di Trapani. CIG: 7765546B46 CUP: G92C16000210006". This should be transcribed as a separate paragraph.
+
+5. **Identify and Transcribe Main Heading:** There's a clear main heading "IL PRESIDENTE DI TURNO DELL'UREGA CENTRALE". This is a prominent title, so it will be a level 2 heading.
+
+6. **Transcribe Premesso Section:** The document contains a "Premesso" section, which is a list of introductory statements. Each statement is a paragraph. I will transcribe each paragraph as a separate paragraph in Markdown.
+
+7. **Identify and Transcribe Determina Section:** The final section is "DETERMINA", which is another main heading. I will render this as a level 2 heading.
+
+8. **Transcribe Main Body Text:** The last paragraph under "DETERMINA" is the main body of the decision. It describes the composition of the commission. I will transcribe this as a single paragraph.
+
+9. **Review and Format:** I will review the entire Markdown output to ensure all text is transcribed, headings are correctly formatted, and there are no extra spaces or missing elements. No images, tables, or complex layouts are present, so the conversion is straightforward.
+</think>
+
+<answer>
+![European Union logo](image_1.png)
+Unione Europea
+REPUBBLICA ITALIANA
+Regione Siciliana
+Assessorato delle Infrastrutture e della Mobilità
+Dipartimento Regionale Tecnico
+Ufficio regionale per l'espletamento di Gare per l'appalto di lavori pubblici
+SEZIONE CENTRALE
+PRESIDENZA DI TURNO BIMESTRE GIUGNO - LUGLIO 2019
+della Sezione territoriale di Siracusa
+
+Siracusa prot. n. 0136563 del 27/6/2019
+
+## Oggetto: Determina del Presidente di turno della Sezione centrale dell'Urega di costituzione della Commissione giudicatrice per la gara relativa al “Miglioramento degli standards di fruizione ed intervento di restauro del tempio di Segesta”. Procedura aperta con il criterio dell'offerta economicamente più vantaggiosa.
+S.A.: Soprintendenza per i Beni Culturali e Ambientali di Trapani. CIG: 7765546B46 CUP: G92C16000210006
+
+## IL PRESIDENTE DI TURNO DELL'UREGA CENTRALE
+
+Premesso:
+che nel caso di procedura di gara da svolgersi con il criterio dell'offerta economicamente vantaggiosa, la valutazione delle offerte dal punto di vista tecnico ed economico è affidata ad una commissione giudicatrice composta da tre componenti e costituita sensi dell'art. 9, comma 22, della legge regionale 12/2011 e ss.mm.ii.;
+che con nota prot. n. 102230 del 15/05/2019 il Servizio 6 – UREGA Centrale ha inoltrato la richiesta della Sezione territoriale dell'Urega di Trapani finalizzata alla costituzione della suddetta Commissione;
+che la Stazione appaltante ha indicato la Sezione B1.2 dell'Albo per il sorteggio del componente esperto ;
+che con sorteggio del
+
+--- Page 2 ---
+
+**Presidente titolare**: Ing. Teresi Giancarlo;
+**Presidente supplente**: Ing. Canale Pietro;
+**Componente esperto titolare sez. B1.2**: Ing. Tagliavia Andrea;
+**Componente esperto supplente sottosez. B1.2**: Arch. Ricotta Comiso ;
+**Componente della S.A. titolare**: Sig. Guastella Tommaso;
+**Componente della S.A. supplente**: Sig. Figuccio Bartolomeo.
+
+Si da mandato alla segreteria Tecnica dell'Urega di Siracusa, di pubblicare la presente determina sul sito istituzionale dell'Ufficio presente nel portale informatico regionale e di notificare la presente determina ai componenti sopraindicati, all'Area 1 del Dipartimento Regionale Tecnico, al Servizio 6 Sezione Centrale dell'Urega, alla Sezione territoriale dell'Urega di Trapani, competente per l'espletamento della gara, ed alla Stazione Appaltante Soprintendenza per i Beni Culturali e Ambientali di Trapani con allegati le dichiarazioni e i curricula di tutti i componenti per la pubblicazione.
+
+IL PRESIDENTE DI TURNO DELLA SEZIONE CENTRALE
+(Arch. Salvatore Martinez)
+
+![Signature of Arch. Salvatore Martinez](image_1.png)
